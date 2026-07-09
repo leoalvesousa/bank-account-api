@@ -31,3 +31,4 @@ C:\Users\Office\BankAccountApi\obj\Debug\net8.0\refint\BankAccountApi.dll
 C:\Users\Office\BankAccountApi\obj\Debug\net8.0\BankAccountApi.pdb
 C:\Users\Office\BankAccountApi\obj\Debug\net8.0\BankAccountApi.genruntimeconfig.cache
 C:\Users\Office\BankAccountApi\obj\Debug\net8.0\ref\BankAccountApi.dll
+C:\Users\Office\BankAccountApi\obj\Debug\net8.0\BankAccountApi.sourcelink.json
