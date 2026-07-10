@@ -10,7 +10,7 @@
         "projectUniqueName": "C:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj",
         "projectName": "BankAccountApi",
         "projectPath": "C:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj",
-        "packagesPath": "C:\\Users\\Office\\.nuget\\packages\\",
+        "packagesPath": "C:\\Users\\Office\\AppData\\Local\\Temp\\cursor-sandbox-cache\\80f1cc6d8481a7a40bc8078392649da1\\nuget",
         "outputPath": "C:\\Users\\Office\\BankAccountApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -46,6 +46,16 @@
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[8.0.28, )"
+            },
+            "Microsoft.EntityFrameworkCore.Design": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[8.0.15, )"
+            },
+            "Microsoft.EntityFrameworkCore.SqlServer": {
+              "target": "Package",
+              "version": "[8.0.15, )"
             },
             "Swashbuckle.AspNetCore": {
               "target": "Package",
