@@ -10,7 +10,7 @@
         "projectUniqueName": "C:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj",
         "projectName": "BankAccountApi",
         "projectPath": "C:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj",
-        "packagesPath": "C:\\Users\\Office\\AppData\\Local\\Temp\\cursor-sandbox-cache\\80f1cc6d8481a7a40bc8078392649da1\\nuget",
+        "packagesPath": "C:\\Users\\Office\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\Office\\BankAccountApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
@@ -43,6 +43,10 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "DotNetEnv": {
+              "target": "Package",
+              "version": "[3.2.0, )"
+            },
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[8.0.28, )"

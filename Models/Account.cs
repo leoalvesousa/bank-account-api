@@ -56,22 +56,22 @@ public class Account
 
     private static string GenerateAccountNumber()
     {
-    return Random.Shared.Next(1000, 9999).ToString();
+        return Random.Shared.Next(1000, 9999).ToString();
     }
 
     public void ChangeHolderName(string holderName)
     {
-    ValidateHolderName(holderName);
+        ValidateHolderName(holderName);
 
-    HolderName = holderName;
+        HolderName = holderName;
     }
 
-public void ChangeBalance(decimal balance)
-{
-    if (balance < 0)
+    public void ChangeBalance(decimal balance)
     {
-        throw new ArgumentException("Balance must be greater than 0");
+        if (balance < 0)
+        {
+            throw new ArgumentException("Balance must be greater than 0");
+        }
+        Balance = balance;
     }
-    Balance = balance;
-}
 }

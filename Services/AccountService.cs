@@ -77,7 +77,7 @@ public class AccountService : IAccountService
             throw new Exception("Conta não encontrada.");
 
         account.Withdraw(amount);
-    
+
         await _repository.UpdateAsync(account);
 
         return MapToResponse(account);
@@ -100,7 +100,7 @@ public class AccountService : IAccountService
         {
             Id = account.Id,
             HolderName = account.HolderName,
-            Balance = account.Balance
+            AccountNumber = account.AccountNumber
         };
     }
 }
