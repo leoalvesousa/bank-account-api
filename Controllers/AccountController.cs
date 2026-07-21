@@ -1,9 +1,10 @@
 using BankAccountApi.DTOs;
 using BankAccountApi.Interfaces;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Authorization;
 
 namespace BankAccountApi.Controllers;
-
+[Authorize]
 [ApiController]
 [Route("api/[controller]")]
 public class AccountsController : ControllerBase

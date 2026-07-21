@@ -100,7 +100,8 @@ public class AccountService : IAccountService
         {
             Id = account.Id,
             HolderName = account.HolderName,
-            AccountNumber = account.AccountNumber
+            AccountNumber = account.AccountNumber,
+            Balance = account.Balance
         };
     }
 }
