@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj": {}
+    "c:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj": {
+    "c:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj",
+        "projectUniqueName": "c:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj",
         "projectName": "BankAccountApi",
-        "projectPath": "C:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj",
-        "packagesPath": "C:\\Users\\Office\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Office\\BankAccountApi\\obj\\",
+        "projectPath": "c:\\Users\\Office\\BankAccountApi\\BankAccountApi.csproj",
+        "packagesPath": "C:\\Users\\Office\\AppData\\Local\\Temp\\cursor-sandbox-cache\\099fae8d7b2c5fa5b820c97f31f676dc\\nuget",
+        "outputPath": "c:\\Users\\Office\\BankAccountApi\\obj\\",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "C:\\Users\\Office\\AppData\\Roaming\\NuGet\\NuGet.Config"

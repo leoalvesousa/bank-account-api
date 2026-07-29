@@ -1,3 +1,4 @@
+using BankAccountApi;
 using BankAccountApi.AccountServices;
 using BankAccountApi.Data;
 using BankAccountApi.Interfaces;
@@ -11,16 +12,14 @@ Env.Load();
 
 var builder = WebApplication.CreateBuilder(args);
 
-var connectionString =
-    $"Server={Environment.GetEnvironmentVariable("DB_SERVER")};" +
-    $"Database={Environment.GetEnvironmentVariable("DB_NAME")};" +
-    $"User Id={Environment.GetEnvironmentVariable("DB_USER")};" +
-    $"Password={Environment.GetEnvironmentVariable("DB_PASSWORD")};" +
-    "Encrypt=True;TrustServerCertificate=True;";
+var connectionString = EnvVars.ConnectionString;
+var jwtKey = EnvVars.JwtKey;
+var jwtIssuer = EnvVars.JwtIssuer;
+var jwtAudience = EnvVars.JwtAudience;
 
 builder.Services.AddControllers();
 builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlServer(builder.Configuration.GetConnectionString("DefaultConnection")));
+    options.UseSqlServer(connectionString));
 builder.Services.AddScoped<IAccountRepository, AccountRepository>();
 builder.Services.AddScoped<IAccountService, AccountService>();
 builder.Services.AddScoped<IUserRepository, UserRepository>();
@@ -54,8 +53,6 @@ builder.Services.AddSwaggerGen(options =>
         }
     });
 });
-builder.Services.AddDbContext<AppDbContext>(options =>
-    options.UseSqlServer(connectionString));
 builder.Services
     .AddAuthentication("Bearer")
     .AddJwtBearer(options =>
@@ -67,13 +64,11 @@ builder.Services
             ValidateLifetime = true,
             ValidateIssuerSigningKey = true,
 
-            ValidIssuer = builder.Configuration["Jwt:Issuer"],
-            ValidAudience = builder.Configuration["Jwt:Audience"],
+            ValidIssuer = jwtIssuer,
+            ValidAudience = jwtAudience,
 
             IssuerSigningKey = new SymmetricSecurityKey(
-                System.Text.Encoding.UTF8.GetBytes(
-                    builder.Configuration["Jwt:Key"]!
-                ))
+                System.Text.Encoding.UTF8.GetBytes(jwtKey))
         };
     });
 

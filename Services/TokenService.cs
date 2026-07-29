@@ -19,9 +19,7 @@ public class TokenService : ITokenService
 
 
         var key = new SymmetricSecurityKey(
-            Encoding.UTF8.GetBytes(
-                Environment.GetEnvironmentVariable("JWT_KEY")!
-            ));
+            Encoding.UTF8.GetBytes(EnvVars.JwtKey));
 
 
         var credentials = new SigningCredentials(
@@ -31,8 +29,8 @@ public class TokenService : ITokenService
 
 
         var token = new JwtSecurityToken(
-            issuer: Environment.GetEnvironmentVariable("JWT_ISSUER"),
-            audience: Environment.GetEnvironmentVariable("JWT_AUDIENCE"),
+            issuer: EnvVars.JwtIssuer,
+            audience: EnvVars.JwtAudience,
             claims: claims,
             expires: DateTime.UtcNow.AddHours(2),
             signingCredentials: credentials
